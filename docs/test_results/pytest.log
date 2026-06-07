@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/vineetha-portfolio/projects/financial-document-rag-copilot/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/vineetha-portfolio/projects/financial-document-rag-copilot
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 12 items
+
+tests/test_data.py::test_deterministic[11] PASSED                        [  8%]
+tests/test_data.py::test_deterministic[17] PASSED                        [ 16%]
+tests/test_data.py::test_queries_have_relevant_docs PASSED               [ 25%]
+tests/test_data.py::test_doc_id_unique PASSED                            [ 33%]
+tests/test_judge.py::test_judge_returns_three_scores_in_range PASSED     [ 41%]
+tests/test_judge.py::test_mock_llm_deterministic PASSED                  [ 50%]
+tests/test_rerank.py::test_rerank_returns_subset PASSED                  [ 58%]
+tests/test_retrieval.py::test_bm25_returns_top_k PASSED                  [ 66%]
+tests/test_retrieval.py::test_dense_returns_top_k PASSED                 [ 75%]
+tests/test_retrieval.py::test_rrf_fuse_keeps_top_items PASSED            [ 83%]
+tests/test_retrieval.py::test_hybrid_query_returns_top_k PASSED          [ 91%]
+tests/test_runner.py::test_runner_smoke_lite PASSED                      [100%]
+
+============================== 12 passed in 0.75s ==============================
